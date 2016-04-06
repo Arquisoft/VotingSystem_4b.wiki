@@ -6,7 +6,9 @@
 # Acuerdos adoptados
 
 -Se añadirá a la base de datos, las tablas nuevas acordadas con el grupo 4b2, se almacenará en memoria como en la práctica 1, utilizando Spring: 
+   
    -Almacenar los Colegios electorales con su código, circunscripción y comunidad autónoma.
+
    -Almacenar los votos con el partido al que se ha votado y el colegio electoral en el que se ha realizado la votación.
 
 -Se realizará la persistencia, encargada de modificar los datos o añadir nuevos datos a la base.
